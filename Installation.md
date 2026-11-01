@@ -1,5 +1,3 @@
-# Installation
-
 ## Windows installer
 
 1. Open the [Inkwell releases page](https://github.com/LeTrollologist/Inkwell/releases).
